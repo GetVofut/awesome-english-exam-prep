@@ -21,6 +21,7 @@ A short, maintained list of free and low-cost resources for **English proficienc
 
 - [IELTS band descriptors](https://ielts.org/take-a-test/preparation-resources/band-descriptors) - the public writing and speaking scales.
 - [TOEFL writing rubrics](https://www.ets.org/toefl/test-takers/ibt/scores/understanding-scores.html) - scoring guides.
+- [CELPIP Score Chart](https://celpipscorechart.com) - free calculator that turns CELPIP practice scores into CELPIP and CLB levels.
 
 ## Contributing
 
