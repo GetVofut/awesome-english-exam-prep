@@ -10,6 +10,7 @@ A short, maintained list of free and low-cost resources for **English proficienc
 - [PTE Academic sample questions](https://www.pearsonpte.com/preparation) - free practice sets from Pearson.
 - [Duolingo English Test practice](https://englishtest.duolingo.com/prepare) - free practice tests and question types.
 - [CELPIP free resources](https://www.celpip.ca/prepare-for-celpip/free-resources/) - official sample tasks.
+- [WinkLingo Shadowing & TED/BBC Collocations](https://winklingo.com/en/shadowing) - free 4-accent (US/UK/AU/CA) speech-rate shadowing studio and 333M+ YouTube spoken lines for IELTS/TOEFL listening.
 
 ## Writing feedback
 
